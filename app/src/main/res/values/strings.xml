@@ -1,0 +1,80 @@
+<resources>
+    <string name="app_name">EVE ESI 工具</string>
+    <string name="tab_dashboard">仪表盘</string>
+    <string name="tab_geography">星图</string>
+    <string name="tab_database">数据库</string>
+    <string name="tab_market">市场</string>
+    <string name="tab_orgs">组织</string>
+    <string name="tab_state">全服动态</string>
+    <string name="tab_industry">工业</string>
+    <string name="tab_lore">背景故事</string>
+
+    <string name="title_dashboard">服务器仪表盘</string>
+    <string name="server_status">服务器状态</string>
+    <string name="players">玩家人数: %1$d</string>
+    <string name="version">版本: %1$s</string>
+    <string name="btn_refresh_status">刷新状态</string>
+
+    <string name="top_activity">最近一小时活跃统计</string>
+    <string name="btn_refresh_stats">刷新统计</string>
+
+    <string name="title_geography">宇宙星图</string>
+    <string name="geography_subtitle">活跃星系空间分布 (X/Z 轴投影)</string>
+
+    <string name="title_database">物品数据库</string>
+    <string name="item_type_id">物品 ID</string>
+    <string name="btn_lookup">查询</string>
+
+    <string name="character_search">角色搜索</string>
+    <string name="character_name">角色名称</string>
+    <string name="btn_search">搜索</string>
+
+    <string name="title_market">市场数据</string>
+    <string name="region_id">星域 ID (Forge: 10000002)</string>
+    <string name="btn_fetch_market">获取市场数据</string>
+    <string name="market_avg_price">全服平均价: %1$.2f ISK</string>
+    <string name="market_adj_price">调整价: %1$.2f ISK</string>
+    <string name="market_orders">公开订单 (前50条)</string>
+    <string name="market_history">最近30天走势</string>
+    <string name="order_price">%1$.2f ISK</string>
+    <string name="order_volume">数量: %1$d</string>
+    <string name="order_type_buy">买单</string>
+    <string name="order_type_sell">卖单</string>
+    <string name="history_date">%1$s: 均价 %2$.2f ISK</string>
+
+    <string name="title_orgs">联盟与军团</string>
+    <string name="org_id_label">输入 ID (联盟或军团)</string>
+    <string name="btn_fetch_alliance">查询联盟</string>
+    <string name="btn_fetch_corp">查询军团</string>
+    <string name="org_name">名称: %1$s [%2$s]</string>
+    <string name="org_founded">成立时间: %1$s</string>
+    <string name="org_members">成员数量: %1$d</string>
+    <string name="org_tax">税率: %1$.1f%%</string>
+    <string name="org_ceo">CEO/执行官 ID: %1$d</string>
+
+    <string name="title_state">入侵与主权战役</string>
+    <string name="btn_refresh_state">刷新动态</string>
+    <string name="incursions_label">当前入侵 (萨沙)</string>
+    <string name="incursion_info">%1$s - 状态: %2$s (影响度: %3$.1f%%)</string>
+    <string name="sovereignty_label">主权战役 (Top 20)</string>
+    <string name="campaign_info">星系: %1$d - 类型: %2$s</string>
+    <string name="campaign_time">开始时间: %1$s</string>
+
+    <string name="title_industry">工业利润计算器</string>
+    <string name="product_label">目标产物</string>
+    <string name="material_cost">总材料成本: %1$.2f ISK</string>
+    <string name="product_value">预估产值: %1$.2f ISK</string>
+    <string name="profit_label">预估利润: %1$.2f ISK</string>
+    <string name="profit_margin">利润率: %1$.1f%%</string>
+
+    <string name="title_lore">势力与种族</string>
+    <string name="factions">势力</string>
+    <string name="races">种族</string>
+
+    <string name="error_prefix">错误: %1$s</string>
+    <string name="sec_status">安等: %1$.1f</string>
+    <string name="kills_count">%1$d 击杀</string>
+    <string name="jumps_count">%1$d 跳跃</string>
+    <string name="corp_id">军团 ID: %1$d</string>
+    <string name="zkill_value">价值: %1$.2fM ISK</string>
+</resources>

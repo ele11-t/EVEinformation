@@ -1,0 +1,17 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="@color/esi_deep_space"
+        android:pathData="M0,0h108v108h-108z" />
+    <path
+        android:fillColor="@color/esi_nebula_blue"
+        android:pathData="M54,54m-45,0a45,45 0,1 1,90 0a45,45 0,1 1,-90 0" />
+    <!-- Background Grid -->
+    <path
+        android:strokeColor="#1AFFFFFF"
+        android:strokeWidth="0.5"
+        android:pathData="M0,0l108,108M108,0l-108,108M54,0v108M0,54h108" />
+</vector>
